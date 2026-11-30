@@ -4,42 +4,43 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ONE PIECE | Fashion • Women • Kids</title>
-  <meta name="description" content="ONE PIECE — More Than Just Clothes. Connect with us on Instagram, Facebook, WhatsApp, or pay via InstaPay." />
+  <meta name="description" content="ONE PIECE — More Than Just Clothes. Shop our online store, connect with us on Instagram, Facebook, WhatsApp, or pay via InstaPay." />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts: Playfair Display, Montserrat, Great Vibes, Cairo -->
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, Great Vibes, Cairo -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind Custom Configuration -->
+  <!-- Tailwind Custom Brand Configuration -->
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
             brand: {
-              bg: '#FDF2F4',
-              glow: '#FFF9FA',
-              maroon: '#5D1022',
-              burgundy: '#7A1C32',
-              rose: '#E598A8',
-              blush: '#F4CBD3',
-              gold: '#B08D57',
+              maroon: '#6B1D2F',
+              maroonDark: '#5C1626',
+              blush: '#FDECEF',
+              blushDeep: '#F9D8DF',
+              cream: '#FFF9FA',
+              gold: '#B8925A',
+              goldLight: '#DFC59B',
             },
           },
           fontFamily: {
             serif: ['"Playfair Display"', 'serif'],
-            sans: ['"Montserrat"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
             script: ['"Great Vibes"', 'cursive'],
             arabic: ['"Cairo"', 'sans-serif'],
           },
           boxShadow: {
-            'luxury': '0 20px 50px -15px rgba(93, 16, 34, 0.12), 0 4px 18px -4px rgba(93, 16, 34, 0.06)',
-            'btn': '0 4px 14px 0 rgba(93, 16, 34, 0.07)',
-            'btn-hover': '0 8px 22px 0 rgba(93, 16, 34, 0.16)',
+            'luxury': '0 22px 55px -15px rgba(107, 29, 47, 0.14), 0 6px 20px -6px rgba(107, 29, 47, 0.08)',
+            'btn': '0 4px 14px 0 rgba(107, 29, 47, 0.06)',
+            'btn-hover': '0 10px 24px -4px rgba(107, 29, 47, 0.18)',
+            'featured': '0 12px 28px -6px rgba(107, 29, 47, 0.35)',
           }
         }
       }
@@ -47,18 +48,18 @@
   </script>
 
   <style>
-    /* Subtle radial blush background for luxury warmth */
+    /* Soft radial blush background */
     body {
-      background-color: #FDF2F4;
-      background-image: radial-gradient(circle at 50% 0%, #FFF9FA 0%, #FDF2F4 65%, #F9E5E9 100%);
+      background-color: #FDECEF;
+      background-image: radial-gradient(circle at 50% 0%, #FFF9FA 0%, #FDECEF 65%, #F9D8DF 100%);
       -webkit-tap-highlight-color: transparent;
     }
 
-    /* Smooth entrance animation for the card */
+    /* Smooth card entrance */
     @keyframes fadeUp {
       from {
         opacity: 0;
-        transform: translateY(14px);
+        transform: translateY(16px);
       }
       to {
         opacity: 1;
@@ -69,44 +70,71 @@
     .animate-fade-up {
       animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
+
+    /* Subtle shimmer sweep on the featured store button */
+    @keyframes shineSweep {
+      0% {
+        transform: translateX(-120%) skewX(-20deg);
+      }
+      100% {
+        transform: translateX(260%) skewX(-20deg);
+      }
+    }
+
+    .btn-shine::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(223, 197, 155, 0.28) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      animation: shineSweep 4.2s ease-in-out infinite;
+      pointer-events: none;
+    }
   </style>
 </head>
-<body class="min-h-screen flex items-center justify-center p-4 sm:p-6 font-sans text-brand-maroon antialiased selection:bg-brand-blush selection:text-brand-maroon">
+<body class="min-h-screen flex items-center justify-center p-4 sm:p-6 font-sans text-brand-maroon antialiased selection:bg-brand-blushDeep selection:text-brand-maroonDark">
 
   <!-- Main Mobile-First Luxury Card -->
-  <main class="relative w-full max-w-[440px] bg-[#FFFDFD] rounded-[32px] shadow-luxury border border-brand-blush/70 overflow-hidden animate-fade-up">
+  <main class="relative w-full max-w-[440px] bg-brand-cream rounded-[32px] shadow-luxury border border-brand-blushDeep/90 overflow-hidden animate-fade-up">
 
-    <!-- Decorative Top-Left Organic Maroon & Rose Waves -->
+    <!-- Decorative Top-Left Organic Maroon & Blush Waves -->
     <svg class="absolute top-0 left-0 w-44 h-44 pointer-events-none select-none opacity-95" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M0 0H145C118 28 85 38 56 62C30 83 18 112 0 138V0Z" fill="#F4CBD3" fill-opacity="0.7" />
-      <path d="M0 0H112C88 24 62 32 39 52C20 68 11 92 0 112V0Z" fill="#E598A8" fill-opacity="0.65" />
-      <path d="M0 0H78C60 18 40 25 25 40C12 52 6 68 0 82V0Z" fill="#5D1022" />
+      <path d="M0 0H148C120 28 86 38 56 62C30 83 18 112 0 138V0Z" fill="#F9D8DF" fill-opacity="0.85" />
+      <path d="M0 0H112C88 24 62 32 39 52C20 68 11 92 0 112V0Z" fill="#E6A6B4" fill-opacity="0.55" />
+      <path d="M0 0H76C58 18 39 25 24 40C12 52 6 68 0 82V0Z" fill="#6B1D2F" />
     </svg>
 
     <!-- Decorative Top-Right Botanical Leaf Silhouette -->
     <svg class="absolute top-2 right-1 w-28 h-28 pointer-events-none select-none opacity-65" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M112 8C96 28 84 48 74 72" stroke="#E598A8" stroke-width="1.4" stroke-linecap="round" />
-      <path d="M98 24C86 22 76 28 73 36C82 37 92 33 98 24Z" fill="#E598A8" />
-      <path d="M104 34C108 44 103 55 95 60C93 51 96 41 104 34Z" fill="#E598A8" />
-      <path d="M88 42C76 41 66 47 64 56C73 56 82 51 88 42Z" fill="#F4CBD3" />
-      <path d="M92 54C96 64 90 74 82 78C80 70 84 60 92 54Z" fill="#F4CBD3" />
-      <path d="M78 60C67 60 58 66 57 74C65 74 73 69 78 60Z" fill="#E598A8" fill-opacity="0.75" />
+      <path d="M112 8C96 28 84 48 74 72" stroke="#B8925A" stroke-opacity="0.55" stroke-width="1.3" stroke-linecap="round" />
+      <path d="M98 24C86 22 76 28 73 36C82 37 92 33 98 24Z" fill="#E8A9B8" />
+      <path d="M104 34C108 44 103 55 95 60C93 51 96 41 104 34Z" fill="#E8A9B8" />
+      <path d="M88 42C76 41 66 47 64 56C73 56 82 51 88 42Z" fill="#F9D8DF" />
+      <path d="M92 54C96 64 90 74 82 78C80 70 84 60 92 54Z" fill="#F9D8DF" />
+      <path d="M78 60C67 60 58 66 57 74C65 74 73 69 78 60Z" fill="#E8A9B8" fill-opacity="0.75" />
     </svg>
 
-    <!-- Decorative Bottom-Right Organic Maroon & Rose Waves -->
+    <!-- Decorative Bottom-Right Organic Maroon & Blush Waves -->
     <svg class="absolute bottom-0 right-0 w-44 h-44 pointer-events-none select-none opacity-95" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M200 200H55C82 172 115 162 144 138C170 117 182 88 200 62V200Z" fill="#F4CBD3" fill-opacity="0.7" />
-      <path d="M200 200H88C112 176 138 168 161 148C180 132 189 108 200 88V200Z" fill="#E598A8" fill-opacity="0.65" />
-      <path d="M200 200H122C140 182 160 175 175 160C188 148 194 132 200 118V200Z" fill="#5D1022" />
+      <path d="M200 200H52C80 172 114 162 144 138C170 117 182 88 200 62V200Z" fill="#F9D8DF" fill-opacity="0.85" />
+      <path d="M200 200H88C112 176 138 168 161 148C180 132 189 108 200 88V200Z" fill="#E6A6B4" fill-opacity="0.55" />
+      <path d="M200 200H124C142 182 161 175 176 160C188 148 194 132 200 118V200Z" fill="#6B1D2F" />
     </svg>
 
     <!-- Decorative Bottom-Left Botanical Leaf Silhouette -->
     <svg class="absolute bottom-2 left-1 w-28 h-28 pointer-events-none select-none opacity-55" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M8 112C24 92 36 72 46 48" stroke="#E598A8" stroke-width="1.4" stroke-linecap="round" />
-      <path d="M22 96C34 98 44 92 47 84C38 83 28 87 22 96Z" fill="#E598A8" />
-      <path d="M16 86C12 76 17 65 25 60C27 69 24 79 16 86Z" fill="#E598A8" />
-      <path d="M32 78C44 79 54 73 56 64C47 64 38 69 32 78Z" fill="#F4CBD3" />
-      <path d="M28 66C24 56 30 46 38 42C40 50 36 60 28 66Z" fill="#F4CBD3" />
+      <path d="M8 112C24 92 36 72 46 48" stroke="#B8925A" stroke-opacity="0.5" stroke-width="1.3" stroke-linecap="round" />
+      <path d="M22 96C34 98 44 92 47 84C38 83 28 87 22 96Z" fill="#E8A9B8" />
+      <path d="M16 86C12 76 17 65 25 60C27 69 24 79 16 86Z" fill="#E8A9B8" />
+      <path d="M32 78C44 79 54 73 56 64C47 64 38 69 32 78Z" fill="#F9D8DF" />
+      <path d="M28 66C24 56 30 46 38 42C40 50 36 60 28 66Z" fill="#F9D8DF" />
     </svg>
 
     <!-- Card Content Container -->
@@ -114,50 +142,81 @@
 
       <!-- 1. HEADER SECTION -->
       <header class="text-center mb-7">
-        <!-- Brand Signature Logo SVG (Sewing Needle through Thread Loop) -->
+        <!-- Custom ONE PIECE Emblem SVG (Vertical Sewing Needle through Circle) -->
         <div class="flex justify-center mb-3">
-          <svg class="w-16 h-20 drop-shadow-sm" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ONE PIECE Brand Logo">
-            <!-- Graceful Oval / Teardrop Thread Loop -->
-            <path d="M34 32C21.5 34.5 14 45.5 14 58C14 72.5 25.6 84 40 84C54.4 84 66 72.5 66 58C66 45.5 58.5 34.5 46 32" stroke="#5D1022" stroke-width="3.6" stroke-linecap="round" />
-            <!-- Slender Vertical Sewing Needle -->
-            <path d="M40 10C41.8 10 43.2 11.4 43.2 13.2V28C43.2 29.8 42.6 31.5 42.3 33.5L40.9 88.5C40.8 90.5 40.3 93 40 94.5C39.7 93 39.2 90.5 39.1 88.5L37.7 33.5C37.4 31.5 36.8 29.8 36.8 28V13.2C36.8 11.4 38.2 10 40 10Z" fill="#5D1022" />
+          <svg class="w-16 h-20 drop-shadow-sm" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ONE PIECE Brand Emblem">
+            <!-- Thin Circle / Ellipse Loop -->
+            <path d="M34 32C21.5 34.5 14 45.5 14 58C14 72.5 25.6 84 40 84C54.4 84 66 72.5 66 58C66 45.5 58.5 34.5 46 32" stroke="#6B1D2F" stroke-width="3.4" stroke-linecap="round" />
+            <!-- Refined Vertical Sewing Needle -->
+            <path d="M40 10C41.7 10 43.1 11.4 43.1 13.1V28C43.1 29.8 42.5 31.5 42.2 33.5L40.9 88.5C40.8 90.5 40.3 93 40 94.5C39.7 93 39.2 90.5 39.1 88.5L37.8 33.5C37.5 31.5 36.9 29.8 36.9 28V13.1C36.9 11.4 38.3 10 40 10Z" fill="#6B1D2F" />
             <!-- Needle Eye Cutout -->
-            <rect x="38.9" y="15.5" width="2.2" height="10" rx="1.1" fill="#FFFDFD" />
+            <rect x="38.9" y="15.5" width="2.2" height="10" rx="1.1" fill="#FFF9FA" />
           </svg>
         </div>
 
         <!-- Brand Name -->
-        <h1 class="font-serif text-[32px] sm:text-[36px] font-semibold tracking-[0.14em] text-brand-maroon leading-tight">
+        <h1 class="font-serif text-[32px] sm:text-[36px] font-semibold tracking-[0.14em] text-brand-maroonDark leading-tight">
           ONE PIECE
         </h1>
 
-        <!-- Subtitle with thin flanking lines -->
+        <!-- Subtitle with gold-tinted flanking lines -->
         <div class="flex items-center justify-center gap-3 mt-2">
-          <span class="h-[1px] w-7 bg-brand-maroon/40"></span>
-          <p class="text-[10.5px] sm:text-[11px] font-medium tracking-[0.22em] text-[#6B1D2F] uppercase">
+          <span class="h-[1px] w-7 bg-brand-gold/60"></span>
+          <p class="text-[10.5px] sm:text-[11px] font-semibold tracking-[0.22em] text-brand-maroon uppercase">
             FASHION &bull; WOMEN &bull; KIDS
           </p>
-          <span class="h-[1px] w-7 bg-brand-maroon/40"></span>
+          <span class="h-[1px] w-7 bg-brand-gold/60"></span>
         </div>
 
-        <!-- Romantic Script Tagline -->
-        <p class="font-script text-[26px] sm:text-[28px] text-brand-maroon mt-2.5 leading-snug">
+        <!-- Delicate Script Tagline -->
+        <p class="font-script text-[27px] sm:text-[29px] text-brand-maroon mt-2 leading-snug">
           More Than Just Clothes
         </p>
       </header>
 
-      <!-- 2. SOCIAL & CONTACT ACTION BUTTONS -->
-      <section aria-label="Social Media and Contact Links" class="space-y-3.5">
+      <!-- 2. FEATURED STORE & SOCIAL LINKS -->
+      <section aria-label="Store and Social Media Links" class="space-y-3.5">
 
-        <!-- Instagram Button -->
+        <!-- 1. Featured Primary Button: Shop Our Website -->
+        <a
+          href="https://claude.ai/artifact/3bAgC2Emx11szgWK67RQT5#shop"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-shine group relative overflow-hidden flex items-center justify-between w-full px-4 py-4 bg-gradient-to-r from-brand-maroonDark via-brand-maroon to-[#7D2237] text-brand-cream rounded-2xl border border-brand-gold/70 shadow-featured hover:shadow-btn-hover hover:-translate-y-0.5 transition-all duration-300 active:scale-[0.98]"
+        >
+          <div class="flex items-center gap-3.5 relative z-10">
+            <div class="w-11 h-11 rounded-xl bg-brand-cream/15 border border-brand-goldLight/40 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-300">
+              <!-- Shopping Bag SVG Icon -->
+              <svg class="w-5 h-5 text-brand-goldLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </div>
+            <div class="text-left">
+              <div class="flex items-center gap-2">
+                <span class="text-[15px] font-bold tracking-wide leading-tight text-white">Shop Our Website</span>
+                <span class="px-2 py-0.5 text-[9.5px] font-bold uppercase tracking-wider rounded-full bg-brand-gold text-white shadow-sm">
+                  Shop Now
+                </span>
+              </div>
+              <span class="block text-[11.5px] text-brand-blushDeep/95 mt-0.5">Browse our latest collection</span>
+            </div>
+          </div>
+          <svg class="w-4 h-4 text-brand-goldLight relative z-10 group-hover:translate-x-1 transition-transform duration-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+
+        <!-- 2. Instagram Button -->
         <a
           href="https://www.instagram.com/theonepiece.co?fqnt=bWswN25wODh6M25i"
           target="_blank"
           rel="noopener noreferrer"
-          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blush/90 hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
+          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blushDeep hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
         >
           <div class="flex items-center gap-3.5">
-            <div class="w-10 h-10 rounded-xl bg-brand-bg group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
+            <div class="w-10 h-10 rounded-xl bg-brand-blush group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
               <!-- Instagram SVG Icon -->
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -167,7 +226,7 @@
             </div>
             <div class="text-left">
               <span class="block text-[14.5px] font-semibold tracking-wide leading-tight">Instagram</span>
-              <span class="block text-[11.5px] text-brand-burgundy/75 group-hover:text-brand-blush transition-colors mt-0.5">@theonepiece.co</span>
+              <span class="block text-[11.5px] text-brand-maroon/70 group-hover:text-brand-blushDeep transition-colors mt-0.5">@theonepiece.co</span>
             </div>
           </div>
           <svg class="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -175,15 +234,15 @@
           </svg>
         </a>
 
-        <!-- Facebook Button -->
+        <!-- 3. Facebook Button -->
         <a
           href="https://www.facebook.com/share/1E4qtLaY8N/"
           target="_blank"
           rel="noopener noreferrer"
-          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blush/90 hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
+          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blushDeep hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
         >
           <div class="flex items-center gap-3.5">
-            <div class="w-10 h-10 rounded-xl bg-brand-bg group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
+            <div class="w-10 h-10 rounded-xl bg-brand-blush group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
               <!-- Facebook SVG Icon -->
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
@@ -191,7 +250,7 @@
             </div>
             <div class="text-left">
               <span class="block text-[14.5px] font-semibold tracking-wide leading-tight">Facebook</span>
-              <span class="block text-[11.5px] text-brand-burgundy/75 group-hover:text-brand-blush transition-colors mt-0.5">Follow our page</span>
+              <span class="block text-[11.5px] text-brand-maroon/70 group-hover:text-brand-blushDeep transition-colors mt-0.5">Follow our page</span>
             </div>
           </div>
           <svg class="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -199,15 +258,15 @@
           </svg>
         </a>
 
-        <!-- WhatsApp Button -->
+        <!-- 4. WhatsApp Button -->
         <a
           href="https://wa.me/201140501719"
           target="_blank"
           rel="noopener noreferrer"
-          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blush/90 hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
+          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blushDeep hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
         >
           <div class="flex items-center gap-3.5">
-            <div class="w-10 h-10 rounded-xl bg-brand-bg group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
+            <div class="w-10 h-10 rounded-xl bg-brand-blush group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
               <!-- WhatsApp SVG Icon -->
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
@@ -215,7 +274,7 @@
             </div>
             <div class="text-left">
               <span class="block text-[14.5px] font-semibold tracking-wide leading-tight">WhatsApp</span>
-              <span class="block text-[11.5px] text-brand-burgundy/75 group-hover:text-brand-blush transition-colors mt-0.5">Order &amp; Inquiries &bull; 01140501719</span>
+              <span class="block text-[11.5px] text-brand-maroon/70 group-hover:text-brand-blushDeep transition-colors mt-0.5">Order &amp; Inquiries &bull; 01140501719</span>
             </div>
           </div>
           <svg class="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -223,13 +282,13 @@
           </svg>
         </a>
 
-        <!-- Call Us Button -->
+        <!-- 5. Call Us Button -->
         <a
           href="tel:+201140501719"
-          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blush/90 hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
+          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blushDeep hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
         >
           <div class="flex items-center gap-3.5">
-            <div class="w-10 h-10 rounded-xl bg-brand-bg group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
+            <div class="w-10 h-10 rounded-xl bg-brand-blush group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
               <!-- Phone SVG Icon -->
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
@@ -237,7 +296,7 @@
             </div>
             <div class="text-left">
               <span class="block text-[14.5px] font-semibold tracking-wide leading-tight">Call Us</span>
-              <span class="block text-[11.5px] text-brand-burgundy/75 group-hover:text-brand-blush transition-colors mt-0.5 tabular-nums">01140501719</span>
+              <span class="block text-[11.5px] text-brand-maroon/70 group-hover:text-brand-blushDeep transition-colors mt-0.5 tabular-nums">01140501719</span>
             </div>
           </div>
           <svg class="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -247,11 +306,10 @@
       </section>
 
       <!-- 3. INSTAPAY PAYMENT CARD -->
-      <section aria-label="InstaPay Payment Information" class="mt-6 p-4 sm:p-5 rounded-2xl bg-brand-bg/85 border border-brand-rose/70 text-center">
+      <section aria-label="InstaPay Payment Information" class="mt-6 p-4 sm:p-5 rounded-2xl bg-brand-blush/90 border border-brand-gold/45 text-center shadow-sm">
         <!-- Badge -->
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-brand-blush text-brand-maroon shadow-sm mb-3">
-          <!-- Wallet / Payment Icon -->
-          <svg class="w-4 h-4 text-brand-burgundy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-brand-blushDeep text-brand-maroon shadow-sm mb-3">
+          <svg class="w-4 h-4 text-brand-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="2" y="5" width="20" height="14" rx="3"></rect>
             <line x1="2" y1="10" x2="22" y2="10"></line>
           </svg>
@@ -260,8 +318,8 @@
           </span>
         </div>
 
-        <!-- Phone / InstaPay Number -->
-        <div class="font-mono text-xl sm:text-2xl font-bold tracking-[0.12em] text-brand-maroon tabular-nums select-all my-1">
+        <!-- InstaPay Number -->
+        <div class="font-mono text-xl sm:text-2xl font-bold tracking-[0.12em] text-brand-maroonDark tabular-nums select-all my-1">
           01140501719
         </div>
 
@@ -270,9 +328,9 @@
           id="copyInstaPayBtn"
           type="button"
           onclick="copyInstaPayNumber()"
-          class="mt-3 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand-maroon hover:bg-brand-burgundy text-white text-xs sm:text-[13px] font-semibold tracking-wide shadow-sm transition-all duration-200 active:scale-[0.98] cursor-pointer"
+          class="mt-3 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand-maroon hover:bg-brand-maroonDark text-white text-xs sm:text-[13px] font-semibold tracking-wide shadow-sm transition-all duration-200 active:scale-[0.98] cursor-pointer"
         >
-          <svg id="copyIcon" class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
             <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
           </svg>
@@ -281,24 +339,23 @@
           </span>
         </button>
 
-        <!-- Helpful Arabic Note -->
-        <p class="font-arabic text-[11.5px] text-brand-burgundy/85 mt-3 leading-relaxed" dir="rtl">
+        <!-- Arabic Helper Note -->
+        <p class="font-arabic text-[11.5px] text-brand-maroon/85 mt-3 leading-relaxed" dir="rtl">
           للدفع عبر إنستا باي، انسخ الرقم وحوّل مباشرة من التطبيق
         </p>
       </section>
 
       <!-- 4. FOOTER -->
       <footer class="mt-7 text-center">
-        <!-- Delicate Divider with Heart SVG -->
         <div class="flex items-center justify-center gap-3 mb-3">
-          <span class="h-[1px] w-14 bg-brand-rose/60"></span>
+          <span class="h-[1px] w-14 bg-brand-gold/45"></span>
           <svg class="w-4 h-4 text-brand-maroon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
           </svg>
-          <span class="h-[1px] w-14 bg-brand-rose/60"></span>
+          <span class="h-[1px] w-14 bg-brand-gold/45"></span>
         </div>
 
-        <p class="text-[12px] text-brand-burgundy/85 font-medium">
+        <p class="text-[12px] text-brand-maroon/85 font-medium">
           Thank you for supporting our small business
         </p>
         <p class="text-[11px] tracking-[0.18em] text-brand-maroon/70 font-serif uppercase mt-1.5">
@@ -314,25 +371,24 @@
     id="toast"
     role="status"
     aria-live="polite"
-    class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none z-50 px-5 py-2.5 rounded-full bg-brand-maroon text-white font-arabic text-sm font-semibold shadow-lg border border-brand-rose/40 transition-all duration-300"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none z-50 px-5 py-2.5 rounded-full bg-brand-maroonDark text-white font-arabic text-sm font-semibold shadow-lg border border-brand-gold/50 transition-all duration-300"
     dir="rtl"
   >
     تم نسخ الرقم بنجاح! ✓
   </div>
 
-  <!-- Interactive Script for Clipboard Copy & Toast -->
+  <!-- Clipboard Copy & Toast Logic -->
   <script>
     let toastTimeout = null;
     let btnTimeout = null;
 
     /**
-     * Copies the InstaPay phone number to the clipboard with a reliable fallback
-     * so it works across all mobile browsers and embedded previews.
+     * Copies the InstaPay phone number using execCommand fallback
+     * so it works reliably across mobile browsers and embedded previews.
      */
     function copyInstaPayNumber() {
       const numberToCopy = '01140501719';
 
-      // Fallback method using a hidden textarea (works reliably in iframes & mobile)
       const fallbackCopy = () => {
         try {
           const textArea = document.createElement('textarea');
@@ -348,11 +404,10 @@
           document.body.removeChild(textArea);
           showCopyFeedback();
         } catch (err) {
-          console.error('Fallback copy failed:', err);
+          console.error('Copy failed:', err);
         }
       };
 
-      // Try modern Clipboard API first, fall back to execCommand if blocked
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(numberToCopy)
           .then(() => showCopyFeedback())
@@ -363,13 +418,12 @@
     }
 
     /**
-     * Displays the toast notification and briefly updates the button label.
+     * Triggers the Arabic toast notification and briefly updates the button label.
      */
     function showCopyFeedback() {
       const toast = document.getElementById('toast');
       const btnText = document.getElementById('copyBtnText');
 
-      // Show toast
       if (toast) {
         toast.classList.remove('opacity-0', 'translate-y-4');
         toast.classList.add('opacity-100', 'translate-y-0');
@@ -381,7 +435,6 @@
         }, 2400);
       }
 
-      // Update button text briefly
       if (btnText) {
         btnText.innerHTML = 'Copied ✓';
         clearTimeout(btnTimeout);
