@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONE PIECE | Fashion • Women • Kids</title>
+  <meta name="description" content="ONE PIECE — More Than Just Clothes. Connect with us on Instagram, Facebook, WhatsApp, or pay via InstaPay." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display, Montserrat, Great Vibes, Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              bg: '#FDF2F4',
+              glow: '#FFF9FA',
+              maroon: '#5D1022',
+              burgundy: '#7A1C32',
+              rose: '#E598A8',
+              blush: '#F4CBD3',
+              gold: '#B08D57',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Montserrat"', 'sans-serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            arabic: ['"Cairo"', 'sans-serif'],
+          },
+          boxShadow: {
+            'luxury': '0 20px 50px -15px rgba(93, 16, 34, 0.12), 0 4px 18px -4px rgba(93, 16, 34, 0.06)',
+            'btn': '0 4px 14px 0 rgba(93, 16, 34, 0.07)',
+            'btn-hover': '0 8px 22px 0 rgba(93, 16, 34, 0.16)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle radial blush background for luxury warmth */
+    body {
+      background-color: #FDF2F4;
+      background-image: radial-gradient(circle at 50% 0%, #FFF9FA 0%, #FDF2F4 65%, #F9E5E9 100%);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Smooth entrance animation for the card */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 sm:p-6 font-sans text-brand-maroon antialiased selection:bg-brand-blush selection:text-brand-maroon">
+
+  <!-- Main Mobile-First Luxury Card -->
+  <main class="relative w-full max-w-[440px] bg-[#FFFDFD] rounded-[32px] shadow-luxury border border-brand-blush/70 overflow-hidden animate-fade-up">
+
+    <!-- Decorative Top-Left Organic Maroon & Rose Waves -->
+    <svg class="absolute top-0 left-0 w-44 h-44 pointer-events-none select-none opacity-95" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M0 0H145C118 28 85 38 56 62C30 83 18 112 0 138V0Z" fill="#F4CBD3" fill-opacity="0.7" />
+      <path d="M0 0H112C88 24 62 32 39 52C20 68 11 92 0 112V0Z" fill="#E598A8" fill-opacity="0.65" />
+      <path d="M0 0H78C60 18 40 25 25 40C12 52 6 68 0 82V0Z" fill="#5D1022" />
+    </svg>
+
+    <!-- Decorative Top-Right Botanical Leaf Silhouette -->
+    <svg class="absolute top-2 right-1 w-28 h-28 pointer-events-none select-none opacity-65" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M112 8C96 28 84 48 74 72" stroke="#E598A8" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M98 24C86 22 76 28 73 36C82 37 92 33 98 24Z" fill="#E598A8" />
+      <path d="M104 34C108 44 103 55 95 60C93 51 96 41 104 34Z" fill="#E598A8" />
+      <path d="M88 42C76 41 66 47 64 56C73 56 82 51 88 42Z" fill="#F4CBD3" />
+      <path d="M92 54C96 64 90 74 82 78C80 70 84 60 92 54Z" fill="#F4CBD3" />
+      <path d="M78 60C67 60 58 66 57 74C65 74 73 69 78 60Z" fill="#E598A8" fill-opacity="0.75" />
+    </svg>
+
+    <!-- Decorative Bottom-Right Organic Maroon & Rose Waves -->
+    <svg class="absolute bottom-0 right-0 w-44 h-44 pointer-events-none select-none opacity-95" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M200 200H55C82 172 115 162 144 138C170 117 182 88 200 62V200Z" fill="#F4CBD3" fill-opacity="0.7" />
+      <path d="M200 200H88C112 176 138 168 161 148C180 132 189 108 200 88V200Z" fill="#E598A8" fill-opacity="0.65" />
+      <path d="M200 200H122C140 182 160 175 175 160C188 148 194 132 200 118V200Z" fill="#5D1022" />
+    </svg>
+
+    <!-- Decorative Bottom-Left Botanical Leaf Silhouette -->
+    <svg class="absolute bottom-2 left-1 w-28 h-28 pointer-events-none select-none opacity-55" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M8 112C24 92 36 72 46 48" stroke="#E598A8" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M22 96C34 98 44 92 47 84C38 83 28 87 22 96Z" fill="#E598A8" />
+      <path d="M16 86C12 76 17 65 25 60C27 69 24 79 16 86Z" fill="#E598A8" />
+      <path d="M32 78C44 79 54 73 56 64C47 64 38 69 32 78Z" fill="#F4CBD3" />
+      <path d="M28 66C24 56 30 46 38 42C40 50 36 60 28 66Z" fill="#F4CBD3" />
+    </svg>
+
+    <!-- Card Content Container -->
+    <div class="relative z-10 px-6 pt-11 pb-9 sm:px-8">
+
+      <!-- 1. HEADER SECTION -->
+      <header class="text-center mb-7">
+        <!-- Brand Signature Logo SVG (Sewing Needle through Thread Loop) -->
+        <div class="flex justify-center mb-3">
+          <svg class="w-16 h-20 drop-shadow-sm" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ONE PIECE Brand Logo">
+            <!-- Graceful Oval / Teardrop Thread Loop -->
+            <path d="M34 32C21.5 34.5 14 45.5 14 58C14 72.5 25.6 84 40 84C54.4 84 66 72.5 66 58C66 45.5 58.5 34.5 46 32" stroke="#5D1022" stroke-width="3.6" stroke-linecap="round" />
+            <!-- Slender Vertical Sewing Needle -->
+            <path d="M40 10C41.8 10 43.2 11.4 43.2 13.2V28C43.2 29.8 42.6 31.5 42.3 33.5L40.9 88.5C40.8 90.5 40.3 93 40 94.5C39.7 93 39.2 90.5 39.1 88.5L37.7 33.5C37.4 31.5 36.8 29.8 36.8 28V13.2C36.8 11.4 38.2 10 40 10Z" fill="#5D1022" />
+            <!-- Needle Eye Cutout -->
+            <rect x="38.9" y="15.5" width="2.2" height="10" rx="1.1" fill="#FFFDFD" />
+          </svg>
+        </div>
+
+        <!-- Brand Name -->
+        <h1 class="font-serif text-[32px] sm:text-[36px] font-semibold tracking-[0.14em] text-brand-maroon leading-tight">
+          ONE PIECE
+        </h1>
+
+        <!-- Subtitle with thin flanking lines -->
+        <div class="flex items-center justify-center gap-3 mt-2">
+          <span class="h-[1px] w-7 bg-brand-maroon/40"></span>
+          <p class="text-[10.5px] sm:text-[11px] font-medium tracking-[0.22em] text-[#6B1D2F] uppercase">
+            FASHION &bull; WOMEN &bull; KIDS
+          </p>
+          <span class="h-[1px] w-7 bg-brand-maroon/40"></span>
+        </div>
+
+        <!-- Romantic Script Tagline -->
+        <p class="font-script text-[26px] sm:text-[28px] text-brand-maroon mt-2.5 leading-snug">
+          More Than Just Clothes
+        </p>
+      </header>
+
+      <!-- 2. SOCIAL & CONTACT ACTION BUTTONS -->
+      <section aria-label="Social Media and Contact Links" class="space-y-3.5">
+
+        <!-- Instagram Button -->
+        <a
+          href="https://www.instagram.com/theonepiece.co?fqnt=bWswN25wODh6M25i"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blush/90 hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
+        >
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-brand-bg group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
+              <!-- Instagram SVG Icon -->
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </div>
+            <div class="text-left">
+              <span class="block text-[14.5px] font-semibold tracking-wide leading-tight">Instagram</span>
+              <span class="block text-[11.5px] text-brand-burgundy/75 group-hover:text-brand-blush transition-colors mt-0.5">@theonepiece.co</span>
+            </div>
+          </div>
+          <svg class="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+
+        <!-- Facebook Button -->
+        <a
+          href="https://www.facebook.com/share/1E4qtLaY8N/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blush/90 hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
+        >
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-brand-bg group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
+              <!-- Facebook SVG Icon -->
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </div>
+            <div class="text-left">
+              <span class="block text-[14.5px] font-semibold tracking-wide leading-tight">Facebook</span>
+              <span class="block text-[11.5px] text-brand-burgundy/75 group-hover:text-brand-blush transition-colors mt-0.5">Follow our page</span>
+            </div>
+          </div>
+          <svg class="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+
+        <!-- WhatsApp Button -->
+        <a
+          href="https://wa.me/201140501719"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blush/90 hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
+        >
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-brand-bg group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
+              <!-- WhatsApp SVG Icon -->
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </div>
+            <div class="text-left">
+              <span class="block text-[14.5px] font-semibold tracking-wide leading-tight">WhatsApp</span>
+              <span class="block text-[11.5px] text-brand-burgundy/75 group-hover:text-brand-blush transition-colors mt-0.5">Order &amp; Inquiries &bull; 01140501719</span>
+            </div>
+          </div>
+          <svg class="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+
+        <!-- Call Us Button -->
+        <a
+          href="tel:+201140501719"
+          class="group flex items-center justify-between w-full px-4 py-3.5 bg-white hover:bg-brand-maroon text-brand-maroon hover:text-white rounded-2xl border border-brand-blush/90 hover:border-brand-maroon shadow-btn hover:shadow-btn-hover transition-all duration-300 active:scale-[0.98]"
+        >
+          <div class="flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-brand-bg group-hover:bg-white/15 flex items-center justify-center transition-colors duration-300 shrink-0">
+              <!-- Phone SVG Icon -->
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div class="text-left">
+              <span class="block text-[14.5px] font-semibold tracking-wide leading-tight">Call Us</span>
+              <span class="block text-[11.5px] text-brand-burgundy/75 group-hover:text-brand-blush transition-colors mt-0.5 tabular-nums">01140501719</span>
+            </div>
+          </div>
+          <svg class="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </a>
+      </section>
+
+      <!-- 3. INSTAPAY PAYMENT CARD -->
+      <section aria-label="InstaPay Payment Information" class="mt-6 p-4 sm:p-5 rounded-2xl bg-brand-bg/85 border border-brand-rose/70 text-center">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-brand-blush text-brand-maroon shadow-sm mb-3">
+          <!-- Wallet / Payment Icon -->
+          <svg class="w-4 h-4 text-brand-burgundy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="3"></rect>
+            <line x1="2" y1="10" x2="22" y2="10"></line>
+          </svg>
+          <span class="text-xs font-semibold tracking-wide">
+            InstaPay &bull; <span class="font-arabic font-bold">إنستا باي</span>
+          </span>
+        </div>
+
+        <!-- Phone / InstaPay Number -->
+        <div class="font-mono text-xl sm:text-2xl font-bold tracking-[0.12em] text-brand-maroon tabular-nums select-all my-1">
+          01140501719
+        </div>
+
+        <!-- Copy Button -->
+        <button
+          id="copyInstaPayBtn"
+          type="button"
+          onclick="copyInstaPayNumber()"
+          class="mt-3 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand-maroon hover:bg-brand-burgundy text-white text-xs sm:text-[13px] font-semibold tracking-wide shadow-sm transition-all duration-200 active:scale-[0.98] cursor-pointer"
+        >
+          <svg id="copyIcon" class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span id="copyBtnText">
+            Copy Number / <span class="font-arabic font-semibold">نسخ الرقم</span>
+          </span>
+        </button>
+
+        <!-- Helpful Arabic Note -->
+        <p class="font-arabic text-[11.5px] text-brand-burgundy/85 mt-3 leading-relaxed" dir="rtl">
+          للدفع عبر إنستا باي، انسخ الرقم وحوّل مباشرة من التطبيق
+        </p>
+      </section>
+
+      <!-- 4. FOOTER -->
+      <footer class="mt-7 text-center">
+        <!-- Delicate Divider with Heart SVG -->
+        <div class="flex items-center justify-center gap-3 mb-3">
+          <span class="h-[1px] w-14 bg-brand-rose/60"></span>
+          <svg class="w-4 h-4 text-brand-maroon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="h-[1px] w-14 bg-brand-rose/60"></span>
+        </div>
+
+        <p class="text-[12px] text-brand-burgundy/85 font-medium">
+          Thank you for supporting our small business
+        </p>
+        <p class="text-[11px] tracking-[0.18em] text-brand-maroon/70 font-serif uppercase mt-1.5">
+          &copy; ONE PIECE
+        </p>
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none z-50 px-5 py-2.5 rounded-full bg-brand-maroon text-white font-arabic text-sm font-semibold shadow-lg border border-brand-rose/40 transition-all duration-300"
+    dir="rtl"
+  >
+    تم نسخ الرقم بنجاح! ✓
+  </div>
+
+  <!-- Interactive Script for Clipboard Copy & Toast -->
+  <script>
+    let toastTimeout = null;
+    let btnTimeout = null;
+
+    /**
+     * Copies the InstaPay phone number to the clipboard with a reliable fallback
+     * so it works across all mobile browsers and embedded previews.
+     */
+    function copyInstaPayNumber() {
+      const numberToCopy = '01140501719';
+
+      // Fallback method using a hidden textarea (works reliably in iframes & mobile)
+      const fallbackCopy = () => {
+        try {
+          const textArea = document.createElement('textarea');
+          textArea.value = numberToCopy;
+          textArea.setAttribute('readonly', '');
+          textArea.style.position = 'fixed';
+          textArea.style.top = '-9999px';
+          textArea.style.left = '-9999px';
+          document.body.appendChild(textArea);
+          textArea.select();
+          textArea.setSelectionRange(0, 99999);
+          document.execCommand('copy');
+          document.body.removeChild(textArea);
+          showCopyFeedback();
+        } catch (err) {
+          console.error('Fallback copy failed:', err);
+        }
+      };
+
+      // Try modern Clipboard API first, fall back to execCommand if blocked
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(numberToCopy)
+          .then(() => showCopyFeedback())
+          .catch(() => fallbackCopy());
+      } else {
+        fallbackCopy();
+      }
+    }
+
+    /**
+     * Displays the toast notification and briefly updates the button label.
+     */
+    function showCopyFeedback() {
+      const toast = document.getElementById('toast');
+      const btnText = document.getElementById('copyBtnText');
+
+      // Show toast
+      if (toast) {
+        toast.classList.remove('opacity-0', 'translate-y-4');
+        toast.classList.add('opacity-100', 'translate-y-0');
+
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'translate-y-4');
+        }, 2400);
+      }
+
+      // Update button text briefly
+      if (btnText) {
+        btnText.innerHTML = 'Copied ✓';
+        clearTimeout(btnTimeout);
+        btnTimeout = setTimeout(() => {
+          btnText.innerHTML = 'Copy Number / <span class="font-arabic font-semibold">نسخ الرقم</span>';
+        }, 2000);
+      }
+    }
+  </script>
+</body>
+</html>
